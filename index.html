@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>KOMORE — Matcha &amp; Coffee House</title>
+  <meta name="description" content="KOMORE Matcha &amp; Coffee House — a little pause, a lot of matcha. Browse our digital menu of matcha, coffee, tea, pastries and desserts.">
+  <meta name="theme-color" content="#F6F5EF">
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&family=Noto+Sans+JP:wght@400;500&display=swap">
+
+  <link rel="preload" as="image" href="assets/images/hero-iced-matcha-1600.webp" imagesrcset="assets/images/hero-iced-matcha-800.webp 800w, assets/images/hero-iced-matcha-1600.webp 1600w" imagesizes="(min-width: 960px) 46vw, 100vw">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#menu">Skip to menu</a>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header" id="top">
+    <div class="header-inner">
+      <a class="wordmark" href="#home" aria-label="KOMORE home">
+        <span class="wordmark-name" data-brand="name">KOMORE</span>
+        <span class="wordmark-sub" data-brand="subtitle">Matcha &amp; Coffee House</span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#story">Our Story</a></li>
+          <li><a href="#visit">Visit Us</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button class="fav-toggle" type="button" data-action="show-favourites" aria-label="View saved favourites (0)">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.3s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.6a4.3 4.3 0 0 1 7.5 2.5c0 5.6-7.5 10.2-7.5 10.2Z"/></svg>
+          <span class="fav-count" aria-hidden="true">0</span>
+        </button>
+        <button class="menu-button" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open navigation">
+          <span class="menu-button-lines" aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile navigation (opaque full-screen panel) -->
+  <div class="mobile-nav" id="mobile-nav" hidden>
+    <nav aria-label="Mobile">
+      <ul>
+        <li><a href="#home"><span class="mn-num">01</span>Home</a></li>
+        <li><a href="#menu"><span class="mn-num">02</span>Menu</a></li>
+        <li><a href="#story"><span class="mn-num">03</span>Our Story</a></li>
+        <li><a href="#visit"><span class="mn-num">04</span>Visit Us</a></li>
+      </ul>
+    </nav>
+    <p class="mobile-nav-foot" data-brand="tagline">A little pause, a lot of matcha.</p>
+  </div>
+
+  <main>
+    <!-- ============ 01 HERO ============ -->
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow hero-anim" style="--d:0">
+          <span data-brand="name">KOMORE</span>
+          <span class="dot" aria-hidden="true"></span>
+          <span data-brand="subtitle">Matcha &amp; Coffee House</span>
+        </p>
+        <h1 class="hero-title" id="hero-title">
+          <span class="line"><span class="hero-anim" style="--d:1">A little pause,</span></span>
+          <span class="line"><em class="hero-anim" style="--d:2">a lot of matcha.</em></span>
+        </h1>
+        <p class="hero-lede hero-anim" style="--d:3" data-brand="heroLine">Slow down. Sip something good.</p>
+        <div class="hero-ctas hero-anim" style="--d:4">
+          <a class="btn btn-primary" href="#menu">Explore our menu</a>
+          <a class="btn btn-ghost" href="#story">Our story</a>
+        </div>
+      </div>
+
+      <figure class="hero-media">
+        <div class="hero-image-wrap">
+          <img class="hero-image"
+               src="assets/images/hero-iced-matcha-1600.webp"
+               srcset="assets/images/hero-iced-matcha-800.webp 800w, assets/images/hero-iced-matcha-1600.webp 1600w"
+               sizes="(min-width: 960px) 46vw, 100vw"
+               width="1600" height="2399"
+               alt="Iced matcha latte in a glass jar, green matcha cascading into cold milk, beside a potted plant in soft daylight"
+               fetchpriority="high">
+        </div>
+        <figcaption class="hero-caption">
+          <span class="jp" lang="ja" data-brand="accentJp">木漏れ日</span>
+          <span data-brand="accentMeaning">komorebi — sunlight through the leaves</span>
+        </figcaption>
+      </figure>
+    </section>
+
+    <!-- ============ 02 MENU ============ -->
+    <section class="menu-section" id="menu" aria-labelledby="menu-title">
+      <div class="section-head">
+        <p class="section-index"><span>02</span><span class="jp" lang="ja">お品書き</span></p>
+        <h2 class="section-title" id="menu-title">The Menu</h2>
+        <p class="section-intro">Whisked, pulled and baked in-house. Tap any item for tasting notes.</p>
+      </div>
+
+      <div class="menu-controls">
+        <div class="search">
+          <label class="visually-hidden" for="menu-search">Search the menu</label>
+          <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>
+          <input id="menu-search" type="search" placeholder="Find your favourite..." autocomplete="off" spellcheck="false" aria-describedby="menu-status">
+          <button class="search-clear" type="button" aria-label="Clear search" hidden>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+          </button>
+        </div>
+
+        <div class="category-bar">
+          <div class="category-scroll" role="group" aria-label="Filter by category" id="category-list">
+            <!-- category buttons are rendered by script.js from menu-data.js -->
+          </div>
+        </div>
+      </div>
+
+      <p class="menu-status" id="menu-status" role="status" aria-live="polite"></p>
+      <p class="storage-note" hidden>Favourites can’t be saved on this browser, so they’ll reset when you leave the page.</p>
+
+      <ul class="menu-grid" id="menu-grid" aria-label="Menu items">
+        <!-- menu cards are rendered by script.js -->
+      </ul>
+
+      <div class="empty-state" id="empty-state" hidden>
+        <p class="empty-title">Nothing here — yet.</p>
+        <p class="empty-text"></p>
+        <button class="btn btn-ghost btn-small" type="button" data-action="reset-filters">Show the full menu</button>
+      </div>
+
+      <noscript><p class="noscript">Please enable JavaScript to browse the interactive menu.</p></noscript>
+    </section>
+
+    <!-- ============ 03 OUR STORY ============ -->
+    <section class="story" id="story" aria-labelledby="story-title">
+      <div class="story-media">
+        <figure class="story-main reveal">
+          <img src="assets/images/story-interior-1600.webp"
+               srcset="assets/images/story-interior-800.webp 800w, assets/images/story-interior-1600.webp 1600w"
+               sizes="(min-width: 960px) 50vw, 100vw"
+               width="1600" height="2133" loading="lazy" decoding="async"
+               alt="Calm café interior with light wooden slatted walls, linen curtains and simple wooden seating">
+        </figure>
+        <figure class="story-detail reveal">
+          <img src="assets/images/story-whisk-800.webp"
+               srcset="assets/images/story-whisk-800.webp 800w, assets/images/story-whisk-1600.webp 1600w"
+               sizes="(min-width: 960px) 38vw, 75vw"
+               width="1600" height="1067" loading="lazy" decoding="async"
+               alt="Close-up of a bamboo whisk frothing bright green matcha in a bowl">
+        </figure>
+      </div>
+      <div class="story-copy reveal">
+        <p class="section-index"><span>03</span><span class="jp" lang="ja">一服</span></p>
+        <h2 class="section-title" id="story-title">A little ritual of calm.</h2>
+        <p class="story-body" data-brand="description">At KOMORE, we believe the best moments happen when life slows down. From carefully whisked matcha to thoughtfully prepared coffee, every cup is an invitation to pause and enjoy the present.</p>
+        <p class="story-sign"><span class="jp" lang="ja">一服</span> <span>ippuku — a short pause for a cup of tea</span></p>
+      </div>
+    </section>
+
+    <!-- ============ 04 FEATURED ============ -->
+    <section class="featured" id="featured" aria-labelledby="featured-title">
+      <div class="featured-inner">
+        <figure class="featured-media reveal">
+          <img id="featured-image" src="" alt="" loading="lazy" decoding="async" width="1600" height="2000">
+        </figure>
+        <div class="featured-copy reveal">
+          <p class="section-index"><span>04</span><span>Featured special</span></p>
+          <h2 class="featured-title" id="featured-title"></h2>
+          <p class="featured-desc"></p>
+          <p class="featured-price"></p>
+          <button class="btn btn-primary" type="button" id="featured-cta">View details</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 05 VISIT ============ -->
+    <section class="visit" id="visit" aria-labelledby="visit-title">
+      <div class="section-head">
+        <p class="section-index"><span>05</span><span>Visit us</span></p>
+        <h2 class="section-title" id="visit-title">Come and stay a while.</h2>
+      </div>
+      <div class="visit-grid">
+        <div class="visit-block reveal">
+          <h3>Location</h3>
+          <p class="visit-strong" id="visit-location"></p>
+          <p class="visit-muted" id="visit-address"></p>
+          <a class="btn btn-ghost btn-small" id="visit-map" href="#" target="_blank" rel="noopener" hidden>Open in Maps</a>
+          <p class="visit-muted visit-pending" id="visit-map-pending">Map link will appear once a venue address is configured.</p>
+        </div>
+        <div class="visit-block reveal">
+          <h3>Opening hours</h3>
+          <p class="demo-label" id="hours-label"></p>
+          <dl class="hours" id="hours-list"></dl>
+        </div>
+        <div class="visit-block reveal" id="social-block" hidden>
+          <h3>Follow along</h3>
+          <ul class="social-list" id="social-list"></ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p class="footer-brand"><span data-brand="name">KOMORE</span> <span class="footer-sub" data-brand="subtitle">Matcha &amp; Coffee House</span></p>
+      <p class="footer-note">Demo website. The café, menu, prices and hours are fictional and for illustration only. No orders or payments are taken here.</p>
+      <details class="credits">
+        <summary>Photography credits</summary>
+        <p>Photos from <a href="https://unsplash.com/?utm_source=komore_demo&amp;utm_medium=referral" target="_blank" rel="noopener">Unsplash</a>, used under the <a href="https://unsplash.com/license" target="_blank" rel="noopener">Unsplash License</a>.</p>
+        <ul id="credit-list"></ul>
+      </details>
+      <a class="back-top" href="#home">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <!-- ============ PRODUCT DETAIL MODAL ============ -->
+  <div class="modal" id="product-modal" hidden>
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-describedby="modal-desc" tabindex="-1">
+      <button class="modal-close" type="button" data-close aria-label="Close product details">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+      <div class="modal-media" id="modal-media"></div>
+      <div class="modal-body">
+        <p class="modal-cat" id="modal-cat"></p>
+        <h2 class="modal-title" id="modal-title"></h2>
+        <p class="modal-price" id="modal-price"></p>
+        <p class="modal-desc" id="modal-desc"></p>
+        <p class="modal-availability" id="modal-availability" hidden></p>
+        <h3 class="modal-notes-title">Ingredients &amp; tasting notes</h3>
+        <ul class="modal-notes" id="modal-notes"></ul>
+        <button class="btn btn-ghost modal-fav" type="button" id="modal-fav" aria-pressed="false">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.3s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.6a4.3 4.3 0 0 1 7.5 2.5c0 5.6-7.5 10.2-7.5 10.2Z"/></svg>
+          <span>Save to favourites</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script src="menu-data.js"></script>
+  <script src="assets/images/credits.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

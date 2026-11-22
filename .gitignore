@@ -1,0 +1,8 @@
+# QA screenshots (large, regenerated locally)
+qa-screenshots/
+
+# OS / editor files
+Thumbs.db
+.DS_Store
+desktop.ini
+.vscode/
