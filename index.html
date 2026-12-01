@@ -5,14 +5,17 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>KOMORE — Matcha &amp; Coffee House</title>
   <meta name="description" content="KOMORE Matcha &amp; Coffee House — a little pause, a lot of matcha. Browse our digital menu of matcha, coffee, tea, pastries and desserts.">
-  <meta name="theme-color" content="#F6F5EF">
+  <meta name="theme-color" content="#D8E8B0">
+  <meta name="color-scheme" content="light">
   <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&family=Noto+Sans+JP:wght@400;500&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,700;12..96,800&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&family=Noto+Sans+JP:wght@400;500&display=swap">
 
-  <link rel="preload" as="image" href="assets/images/hero-iced-matcha-1600.webp" imagesrcset="assets/images/hero-iced-matcha-800.webp 800w, assets/images/hero-iced-matcha-1600.webp 1600w" imagesizes="(min-width: 960px) 46vw, 100vw">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@500&text=%E6%9C%A8%E6%BC%8F%E3%82%8C%E6%97%A5%E6%8A%B9%E8%8C%B6%E7%8F%88%E7%90%B2%E3%81%8A%E7%84%BC%E3%81%8D%E8%8F%93%E5%AD%90%E7%94%98%E5%91%B3%E3%81%BB%E3%81%86%E3%81%98%E5%93%81%E6%9B%B8%E4%B8%80%E6%9C%8D&display=swap">
+
+  <link rel="preload" as="image" href="assets/images/hero-matcha-latte-1600.webp" imagesrcset="assets/images/hero-matcha-latte-800.webp 800w, assets/images/hero-matcha-latte-1200.webp 1200w, assets/images/hero-matcha-latte-1600.webp 1600w, assets/images/hero-matcha-latte-2400.webp 2400w" imagesizes="(min-width: 960px) 42vw, 84vw">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -61,47 +64,124 @@
   </div>
 
   <main>
-    <!-- ============ 01 HERO ============ -->
+    <!-- ============ 01 HERO: Fresh Matcha Pop ============ -->
     <section class="hero" id="home" aria-labelledby="hero-title">
+      <span class="pop-blob pop-blob-1" aria-hidden="true"></span>
+      <span class="pop-blob pop-blob-2" aria-hidden="true"></span>
+      <span class="pop-blob pop-blob-3" aria-hidden="true"></span>
+      <span class="leaf leaf-1" aria-hidden="true"></span>
+      <span class="leaf leaf-2" aria-hidden="true"></span>
+      <span class="leaf leaf-3" aria-hidden="true"></span>
+      <span class="leaf leaf-4" aria-hidden="true"></span>
+
       <div class="hero-copy">
-        <p class="eyebrow hero-anim" style="--d:0">
-          <span data-brand="name">KOMORE</span>
-          <span class="dot" aria-hidden="true"></span>
-          <span data-brand="subtitle">Matcha &amp; Coffee House</span>
-        </p>
+        <p class="hero-mast hero-anim" style="--d:0"><span class="mast-dot" aria-hidden="true"></span>Now whisking · <span data-brand="subtitle">Matcha &amp; Coffee House</span></p>
         <h1 class="hero-title" id="hero-title">
           <span class="line"><span class="hero-anim" style="--d:1">A little pause,</span></span>
-          <span class="line"><em class="hero-anim" style="--d:2">a lot of matcha.</em></span>
+          <span class="line"><span class="hero-anim" style="--d:2">a lot of <em>matcha<svg class="squiggle" viewBox="0 0 300 24" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M4 16 C 40 4, 70 4, 104 14 S 170 24, 204 12 S 262 4, 296 12"/></svg></em>.</span></span>
         </h1>
         <p class="hero-lede hero-anim" style="--d:3" data-brand="heroLine">Slow down. Sip something good.</p>
         <div class="hero-ctas hero-anim" style="--d:4">
-          <a class="btn btn-primary" href="#menu">Explore our menu</a>
-          <a class="btn btn-ghost" href="#story">Our story</a>
+          <a class="btn btn-primary" href="#menu">Explore our menu <span class="btn-arrow" aria-hidden="true">→</span></a>
+          <a class="text-link" href="#story">Our story</a>
         </div>
+        <nav class="hero-index hero-anim" style="--d:5" aria-label="Jump to a menu category">
+          <p class="index-label">Contents</p>
+          <ol id="hero-index"><!-- rendered by script.js from the categories in menu-data.js --></ol>
+        </nav>
       </div>
 
       <figure class="hero-media">
+        <span class="pop-kanji" lang="ja" aria-hidden="true">抹茶</span>
         <div class="hero-image-wrap">
           <img class="hero-image"
-               src="assets/images/hero-iced-matcha-1600.webp"
-               srcset="assets/images/hero-iced-matcha-800.webp 800w, assets/images/hero-iced-matcha-1600.webp 1600w"
-               sizes="(min-width: 960px) 46vw, 100vw"
-               width="1600" height="2399"
-               alt="Iced matcha latte in a glass jar, green matcha cascading into cold milk, beside a potted plant in soft daylight"
+               src="assets/images/hero-matcha-latte-1600.webp"
+               srcset="assets/images/hero-matcha-latte-800.webp 800w, assets/images/hero-matcha-latte-1200.webp 1200w, assets/images/hero-matcha-latte-1600.webp 1600w, assets/images/hero-matcha-latte-2400.webp 2400w"
+               sizes="(min-width: 960px) 42vw, 84vw"
+               width="1600" height="2400"
+               alt="Iced matcha latte in a tall ribbed glass: a vivid green layer of matcha over cold milk, topped with an ice cube, on a white marble table in soft daylight"
                fetchpriority="high">
         </div>
-        <figcaption class="hero-caption">
-          <span class="jp" lang="ja" data-brand="accentJp">木漏れ日</span>
-          <span data-brand="accentMeaning">komorebi — sunlight through the leaves</span>
-        </figcaption>
+        <svg class="hero-stamp" viewBox="0 0 150 150" aria-hidden="true" focusable="false">
+          <circle cx="75" cy="75" r="74"/>
+          <path id="stamp-ring" d="M75 75 m-54 0 a54 54 0 1 1 108 0 a54 54 0 1 1 -108 0" fill="none"/>
+          <text class="stamp-ring"><textPath href="#stamp-ring">whisked to order · served without hurry ·</textPath></text>
+          <text class="stamp-jp" x="75" y="84" text-anchor="middle">抹茶</text>
+        </svg>
+        <button type="button" class="price-sticker" id="hero-sticker" aria-haspopup="dialog" hidden></button>
+        <span class="pop-tag" aria-hidden="true">✦ hand-whisked</span>
+        <svg class="sparkle sparkle-1" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 0c1 7 5 11 12 12-7 1-11 5-12 12-1-7-5-11-12-12 7-1 11-5 12-12Z"/></svg>
+        <svg class="sparkle sparkle-2" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 0c1 7 5 11 12 12-7 1-11 5-12 12-1-7-5-11-12-12 7-1 11-5 12-12Z"/></svg>
       </figure>
+    </section>
+
+    <!-- campaign tapes (C): two tickers crossing over the edge of the hero, decorative -->
+    <div class="tapes" aria-hidden="true">
+      <div class="ticker ticker-b"><div class="ticker-track" id="ticker-b"></div></div>
+      <div class="ticker"><div class="ticker-track" id="ticker"></div></div>
+    </div>
+
+    <!-- ============ THE KOMORE POUR: scroll-driven ritual ============ -->
+    <section class="pour" id="ritual" aria-labelledby="pour-title">
+      <div class="pour-track" id="pour-track">
+        <div class="pour-stage">
+          <div class="pour-media" id="pour-media"><!-- scenes rendered by script.js from menu-data.js --></div>
+          <div class="pour-veil" aria-hidden="true"></div>
+          <div class="pour-copy">
+            <p class="pour-kicker"><span class="jp" lang="ja" id="pour-jp"></span><span id="pour-title">The Komore Pour</span></p>
+            <div class="pour-texts" id="pour-texts"></div>
+          </div>
+          <nav class="pour-progress" aria-label="Scenes of the Komore Pour">
+            <ol id="pour-steps"></ol>
+            <span class="pour-bar" aria-hidden="true"><i></i></span>
+          </nav>
+          <p class="pour-hint" aria-hidden="true">Scroll <span>↓</span></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ JOURNAL: statement (A) + feature article (B) ============ -->
+    <section class="journal" id="journal" aria-labelledby="journal-title">
+      <div class="statement reveal">
+        <p class="statement-label">Statement</p>
+        <p class="statement-text">We treat every cup as a small work. <span>Stone-ground matcha, whisked to order, served without hurry.</span></p>
+      </div>
+      <article class="article">
+        <div class="article-head reveal">
+          <p class="kick">Feature · The ritual</p>
+          <h2 class="article-title" id="journal-title">The quiet art of <em>whisking</em>.</h2>
+        </div>
+        <p class="article-lead reveal">Before the first sip there is a small ceremony: powder sifted into a bowl, water just off the boil, a bamboo whisk moving in quick, patient strokes.</p>
+        <div class="article-body reveal">
+          <p>At KOMORE we prepare every cup this way. Stone-ground matcha is sifted to keep it smooth, then whisked by hand until a fine jade foam rises to the surface.</p>
+          <p>It takes a minute, perhaps two. We think that minute is the point: a little pause in the middle of the day, made by hand and meant to be noticed.</p>
+        </div>
+        <figure class="article-p1 reveal">
+          <img src="assets/images/pour-matcha-powder-1600.webp" srcset="assets/images/pour-matcha-powder-800.webp 800w, assets/images/pour-matcha-powder-1600.webp 1600w" sizes="(min-width: 960px) 46vw, 100vw" width="1600" height="2400" loading="lazy" decoding="async" alt="Matcha powder in a small white bowl beside a bamboo whisk resting in a grey tea bowl">
+          <figcaption><b>Fig. 1</b> Powder, chashaku and chasen.</figcaption>
+        </figure>
+        <figure class="article-p2 reveal">
+          <img src="assets/images/story-whisk-800.webp" srcset="assets/images/story-whisk-800.webp 800w, assets/images/story-whisk-1600.webp 1600w" sizes="(min-width: 960px) 24vw, 62vw" width="1600" height="1067" loading="lazy" decoding="async" alt="Close-up of a bamboo whisk frothing bright green matcha in a bowl">
+          <figcaption><b>Fig. 2</b> The foam.</figcaption>
+        </figure>
+      </article>
+    </section>
+
+    <!-- ============ LINE-UP (C): signature drinks on coloured sets ============ -->
+    <section class="lineup" id="lineup" aria-labelledby="lineup-title">
+      <div class="lineup-head reveal">
+        <h2 class="lineup-title" id="lineup-title">The <span>green</span> line-up.</h2>
+        <p class="lineup-note">Tap a drink for tasting notes.</p>
+      </div>
+      <ul class="lineup-list" id="lineup-list"><!-- rendered by script.js from menu-data.js (lineup) --></ul>
     </section>
 
     <!-- ============ 02 MENU ============ -->
     <section class="menu-section" id="menu" aria-labelledby="menu-title">
-      <div class="section-head">
+      <div class="section-head reveal">
         <p class="section-index"><span>02</span><span class="jp" lang="ja">お品書き</span></p>
-        <h2 class="section-title" id="menu-title">The Menu</h2>
+        <h2 class="section-title menu-title" id="menu-title">The <em>Menu</em></h2>
+        <span class="menu-kanji" lang="ja" aria-hidden="true">お品書き</span>
         <p class="section-intro">Whisked, pulled and baked in-house. Tap any item for tasting notes.</p>
       </div>
 
@@ -109,16 +189,24 @@
         <div class="search">
           <label class="visually-hidden" for="menu-search">Search the menu</label>
           <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>
-          <input id="menu-search" type="search" placeholder="Find your favourite..." autocomplete="off" spellcheck="false" aria-describedby="menu-status">
+          <input id="menu-search" type="search" placeholder="Search drinks, pastries, flavours…" autocomplete="off" spellcheck="false" enterkeyhint="search" aria-describedby="menu-status">
           <button class="search-clear" type="button" aria-label="Clear search" hidden>
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
           </button>
         </div>
 
-        <div class="category-bar">
-          <div class="category-scroll" role="group" aria-label="Filter by category" id="category-list">
-            <!-- category buttons are rendered by script.js from menu-data.js -->
-          </div>
+        <div class="serve-filter" role="group" aria-label="Filter drinks by temperature" id="serve-filter">
+          <span class="serve-label" aria-hidden="true">Drinks</span>
+          <button type="button" class="seg" data-serve="any" aria-pressed="true">Hot &amp; iced</button>
+          <button type="button" class="seg" data-serve="hot" aria-pressed="false"><svg class="ico-hot" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 7h8.5v3.2A3.3 3.3 0 0 1 7.7 13.5H5.8a3.3 3.3 0 0 1-3.3-3.3ZM11 8h.8a1.6 1.6 0 0 1 0 3.2H11M5.2 2.5c-.6.8.6 1.5 0 2.5M8.2 2.5c-.6.8.6 1.5 0 2.5"/></svg>Hot</button>
+          <button type="button" class="seg" data-serve="iced" aria-pressed="false"><svg class="ico-iced" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v12M2.8 5l10.4 6M2.8 11l10.4-6"/></svg>Iced</button>
+        </div>
+      </div>
+
+      <!-- Sticky on scroll so categories stay one tap away while browsing -->
+      <div class="category-bar" id="category-bar">
+        <div class="category-scroll" role="group" aria-label="Filter by category" id="category-list">
+          <!-- category buttons are rendered by script.js from menu-data.js -->
         </div>
       </div>
 
@@ -136,6 +224,12 @@
       </div>
 
       <noscript><p class="noscript">Please enable JavaScript to browse the interactive menu.</p></noscript>
+    </section>
+
+    <!-- ============ INTERLUDE (B): full-bleed photograph with a pull quote ============ -->
+    <section class="interlude" aria-label="Interlude">
+      <img src="assets/images/pour-matcha-stream-1600.webp" srcset="assets/images/pour-matcha-stream-800.webp 800w, assets/images/pour-matcha-stream-1600.webp 1600w" sizes="(min-width: 900px) 50vw, 100vw" width="1600" height="2400" loading="lazy" decoding="async" alt="A thin stream of bright green matcha poured from a glass jug into a tall glass of iced milk">
+      <blockquote class="reveal">Every cup is an invitation to pause and enjoy the present.<cite>From the KOMORE house notes</cite></blockquote>
     </section>
 
     <!-- ============ 03 OUR STORY ============ -->
@@ -157,6 +251,7 @@
         </figure>
       </div>
       <div class="story-copy reveal">
+        <p class="story-kanji" lang="ja" aria-hidden="true">一服</p>
         <p class="section-index"><span>03</span><span class="jp" lang="ja">一服</span></p>
         <h2 class="section-title" id="story-title">A little ritual of calm.</h2>
         <p class="story-body" data-brand="description">At KOMORE, we believe the best moments happen when life slows down. From carefully whisked matcha to thoughtfully prepared coffee, every cup is an invitation to pause and enjoy the present.</p>
@@ -176,13 +271,18 @@
           <p class="featured-desc"></p>
           <p class="featured-price"></p>
           <button class="btn btn-primary" type="button" id="featured-cta">View details</button>
+
+          <div class="favs-block" id="favs-block" hidden>
+            <h3 class="favs-title">Customer favourites</h3>
+            <ul class="favs-list" id="favs-list"></ul>
+          </div>
         </div>
       </div>
     </section>
 
     <!-- ============ 05 VISIT ============ -->
     <section class="visit" id="visit" aria-labelledby="visit-title">
-      <div class="section-head">
+      <div class="section-head reveal">
         <p class="section-index"><span>05</span><span>Visit us</span></p>
         <h2 class="section-title" id="visit-title">Come and stay a while.</h2>
       </div>
@@ -213,11 +313,12 @@
       <p class="footer-note">Demo website. The café, menu, prices and hours are fictional and for illustration only. No orders or payments are taken here.</p>
       <details class="credits">
         <summary>Photography credits</summary>
-        <p>Photos from <a href="https://unsplash.com/?utm_source=komore_demo&amp;utm_medium=referral" target="_blank" rel="noopener">Unsplash</a>, used under the <a href="https://unsplash.com/license" target="_blank" rel="noopener">Unsplash License</a>.</p>
+        <p>Photos from <a href="https://unsplash.com/?utm_source=komore_demo&amp;utm_medium=referral" target="_blank" rel="noopener">Unsplash</a> (<a href="https://unsplash.com/license" target="_blank" rel="noopener">Unsplash License</a>) and <a href="https://www.pexels.com/" target="_blank" rel="noopener">Pexels</a> (<a href="https://www.pexels.com/license/" target="_blank" rel="noopener">Pexels License</a>).</p>
         <ul id="credit-list"></ul>
       </details>
       <a class="back-top" href="#home">Back to top ↑</a>
     </div>
+    <p class="footer-mega" aria-hidden="true">K<span class="o">o</span>more</p>
   </footer>
 
   <!-- ============ PRODUCT DETAIL MODAL ============ -->
@@ -233,7 +334,10 @@
         <h2 class="modal-title" id="modal-title"></h2>
         <p class="modal-price" id="modal-price"></p>
         <p class="modal-desc" id="modal-desc"></p>
-        <p class="modal-availability" id="modal-availability" hidden></p>
+        <p class="modal-tags">
+          <span class="modal-serve" id="modal-serve" hidden></span>
+          <span class="modal-availability" id="modal-availability" hidden></span>
+        </p>
         <h3 class="modal-notes-title">Ingredients &amp; tasting notes</h3>
         <ul class="modal-notes" id="modal-notes"></ul>
         <button class="btn btn-ghost modal-fav" type="button" id="modal-fav" aria-pressed="false">

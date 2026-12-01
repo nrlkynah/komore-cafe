@@ -25,12 +25,14 @@ window.KOMORE_CONFIG = {
   },
 
   // Overrides the CSS custom properties in styles.css (:root).
+  // Japanese Editorial x Zen Minimalism palette
   theme: {
-    ivory: "#F6F5EF",
-    mist: "#DCE4D3",
-    sage: "#9CAE91",
-    forest: "#566D52",
-    deep: "#334333",
+    ivory: "#FBF6EA",   // warm cream (page)
+    mist: "#F1EAD8",    // deeper cream (section washes)
+    stone: "#E2DAC4",   // lines, frames
+    sage: "#A9C27A",    // soft matcha
+    forest: "#3F6420",  // matcha green for text on cream: 6.4:1
+    deep: "#1F3014",    // deep forest (text, dark rooms): 14:1 on cream
     wood: "#B89D7A"
   },
 
@@ -41,11 +43,53 @@ window.KOMORE_CONFIG = {
 
   // `id` must match each item's `category`. "all" is added automatically.
   categories: [
-    { id: "matcha", label: "Matcha" },
-    { id: "coffee", label: "Coffee" },
-    { id: "tea", label: "Tea" },
-    { id: "pastries", label: "Pastries" },
-    { id: "desserts", label: "Desserts" }
+    // jp + intro are shown as chapter headings when the whole menu is displayed
+    { id: "matcha", label: "Matcha", jp: "抹茶", intro: "Stone-ground and whisked to order." },
+    { id: "coffee", label: "Coffee", jp: "珈琲", intro: "Pulled slowly from a seasonal espresso." },
+    { id: "tea", label: "Tea", jp: "お茶", intro: "Roasted leaves, blossoms and a little sparkle." },
+    { id: "pastries", label: "Pastries", jp: "焼き菓子", intro: "Baked in-house every morning." },
+    { id: "desserts", label: "Desserts", jp: "甘味", intro: "Small, sweet endings." }
+  ],
+
+  /*
+   * The Komore Pour: the scroll-driven ritual under the hero.
+   * Each scene uses a photo from assets/images (NAME-800.webp / NAME-1600.webp).
+   * Optional: video: "assets/video/NAME.mp4" plays muted and looped while its scene is on screen
+   * (the photo stays as its poster and as the fallback).
+   * focus / focusMobile = CSS object-position for the crop.
+   */
+  pour: {
+    title: "The Komore Pour",
+    jp: "お点前",
+    scenes: [
+      { id: "beginning", no: "01", title: "The Beginning", jp: "始まり",
+        text: "Stone-ground matcha, sifted into a small bowl. The chasen waits beside the chawan.",
+        image: "pour-matcha-powder", focus: "50% 30%", focusMobile: "50% 28%",
+        alt: "Top-down view of bright green matcha powder in a small white bowl with a bamboo scoop, and a bamboo whisk resting in a grey tea bowl" },
+      { id: "whisk", no: "02", title: "The Whisk", jp: "点てる",
+        text: "A bamboo chasen, a quick wrist, until a fine jade foam rises.",
+        image: "whisk-video-frame", w2: 1366, video: "assets/video/komore-whisk.mp4",
+        focus: "50% 50%", focusMobile: "38% 50%",
+        alt: "Hands whisking matcha in a grey ceramic bowl with a bamboo chasen, beside a dish of matcha powder" },
+      { id: "pour", no: "03", title: "The Pour", jp: "注ぐ",
+        text: "Poured slowly over cold milk, the green drifts down and settles into layers.",
+        image: "pour-video-frame", w2: 1080, video: "assets/video/komore-pour.mp4", staticImage: "pour-matcha-stream",
+        focus: "50% 40%", focusMobile: "50% 38%",
+        alt: "Bright green matcha poured from a white jug in a thin stream into a tall glass of milk" },
+      { id: "reveal", no: "04", title: "The Reveal", jp: "一服",
+        text: "A little pause, a lot of matcha. Yours, whenever you are ready.",
+        image: "hero-matcha-latte", w2: 2400, focus: "46% 42%", focusMobile: "46% 40%",
+        alt: "The finished iced matcha latte in a ribbed glass on a white marble table in soft daylight",
+        cta: "Explore the menu" }
+    ]
+  },
+
+  // "The green line-up": four drinks shown on coloured sets under the journal (ids from items below)
+  lineup: [
+    { id: "signature-iced-matcha", color: "#F3DC8E" },
+    { id: "matcha-cloud",          color: "#CFE0B0" },
+    { id: "yuzu-sparkling-tea",    color: "#F1C9C4" },
+    { id: "matcha-mille-feuille",  color: "#FBF8F1" }
   ],
 
   // The item opened by the "Featured Special" section.
@@ -58,11 +102,14 @@ window.KOMORE_CONFIG = {
    * - badge: "BESTSELLER", "NEW" or null
    * - availability: short label shown in the detail view, or null
    * - notes: ingredients or tasting notes
+   * - serve: drinks only. ["hot"], ["iced"] or ["hot", "iced"]. Omit for food.
+   *          Drives the Hot / Iced labels and the Hot / Iced filter.
    */
   items: [
     // ---------- MATCHA ----------
     {
       id: "signature-iced-matcha",
+      serve: ["iced"],
       name: "Signature Iced Matcha",
       category: "matcha",
       price: 14,
@@ -75,6 +122,7 @@ window.KOMORE_CONFIG = {
     },
     {
       id: "strawberry-matcha-latte",
+      serve: ["iced"],
       name: "Strawberry Matcha Latte",
       category: "matcha",
       price: 17,
@@ -87,6 +135,7 @@ window.KOMORE_CONFIG = {
     },
     {
       id: "matcha-cloud",
+      serve: ["hot"],
       name: "Matcha Cloud",
       category: "matcha",
       price: 18,
@@ -99,6 +148,7 @@ window.KOMORE_CONFIG = {
     },
     {
       id: "hot-ceremonial-matcha",
+      serve: ["hot"],
       name: "Hot Ceremonial Matcha",
       category: "matcha",
       price: 15,
@@ -113,6 +163,7 @@ window.KOMORE_CONFIG = {
     // ---------- COFFEE ----------
     {
       id: "iced-spanish-latte",
+      serve: ["iced"],
       name: "Iced Spanish Latte",
       category: "coffee",
       price: 15,
@@ -125,6 +176,7 @@ window.KOMORE_CONFIG = {
     },
     {
       id: "vanilla-oat-latte",
+      serve: ["hot"],
       name: "Vanilla Oat Latte",
       category: "coffee",
       price: 17,
@@ -137,18 +189,20 @@ window.KOMORE_CONFIG = {
     },
     {
       id: "classic-americano",
+      serve: ["hot", "iced"],
       name: "Classic Americano",
       category: "coffee",
       price: 10,
       badge: null,
       description: "Two shots of our seasonal espresso lengthened with hot water. Simple and honest.",
       notes: ["Double espresso", "Hot water", "Dark chocolate, toasted nuts"],
-      availability: "Also served iced",
+      availability: null,
       image: "classic-americano",
       alt: "Top-down view of black coffee in a white cup on a pale grey surface"
     },
     {
       id: "flat-white",
+      serve: ["hot"],
       name: "Flat White",
       category: "coffee",
       price: 13,
@@ -163,18 +217,21 @@ window.KOMORE_CONFIG = {
     // ---------- TEA ----------
     {
       id: "hojicha-latte",
+      serve: ["hot"],
       name: "Hojicha Latte",
+      jp: "ほうじ茶",
       category: "tea",
       price: 16,
       badge: null,
       description: "Roasted Japanese green tea with steamed milk. Toasty, low in caffeine, very comforting.",
       notes: ["Hojicha (roasted green tea)", "Steamed milk", "Roasted, caramel, nutty"],
       availability: null,
-      image: null, // no accurate licensed photo found yet — see assets/images/CREDITS.md
+      image: null, // no accurate free photo of a hojicha *latte* exists yet — see assets/images/CREDITS.md
       alt: "Hojicha latte"
     },
     {
       id: "yuzu-sparkling-tea",
+      serve: ["iced"],
       name: "Yuzu Sparkling Tea",
       category: "tea",
       price: 15,
@@ -187,6 +244,7 @@ window.KOMORE_CONFIG = {
     },
     {
       id: "jasmine-green-tea",
+      serve: ["hot"],
       name: "Jasmine Green Tea",
       category: "tea",
       price: 11,
@@ -194,8 +252,8 @@ window.KOMORE_CONFIG = {
       description: "Green tea leaves scented with jasmine blossoms, served in a pot for one.",
       notes: ["Jasmine-scented green tea", "Served hot, in a pot", "Floral, delicate, clean"],
       availability: null,
-      image: null, // no accurate licensed photo found yet — see assets/images/CREDITS.md
-      alt: "Jasmine green tea"
+      image: "jasmine-green-tea",
+      alt: "Steaming cup of amber jasmine tea in a glass cup on a wooden garden table, with white jasmine blossoms beside it"
     },
 
     // ---------- PASTRIES ----------
